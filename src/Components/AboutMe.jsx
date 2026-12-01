@@ -31,7 +31,7 @@ const iconMap = {
   CSS: <FaCss3Alt />,
   PHP: <FaPhp />,
   SQL: <FaDatabase />,
-  Bash: <FaTerminal />,
+  Zsh: <FaTerminal />,
   C: <SiC />,
   "C++": <SiCplusplus />,
   React: <FaReact />,
