@@ -67,7 +67,7 @@ export const projects = [
             pl: "Rekreacja Mac OS 9 przy użyciu React ( TSX ) i TailwindCSS. Stworzyłem ekran główny, kilka aplikacji i obecnie pracuję nad kolejnymi!"
         },
         tags: ["React", "TailwindCSS", "Frontend"],
-        ghLink: "https://github.com/SandwichEater577/Mac-OS-9",
+        ghLink: "https://github.com/SandwichEater577/macOS-9",
         egLink: "https://mac-os-9.vercel.app/",
         status: "working"
     },
