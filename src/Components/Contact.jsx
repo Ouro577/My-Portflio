@@ -15,7 +15,7 @@ import {
 const iconMap = {
   GitHub: <FaGithub />,
   Discord: <FaDiscord />,
-  "School Email": <FaEnvelope />,
+  Email: <FaEnvelope />,
   Slack: <FaSlack />,
   Instagram: <FaInstagram />,
 };
