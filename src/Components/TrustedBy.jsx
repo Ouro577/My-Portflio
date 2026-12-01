@@ -1,7 +1,7 @@
 import { useEffect, useLayoutEffect, useRef, useState } from "react";
 import "./TrustedBy.css";
 import TechniSchoolsLogo from "./TechniSchoolsLogo";
-import { trustedBy } from "../Data/data.js";
+import { partOf } from "../Data/data.js";
 
 const SPEED_PX_PER_SEC = 50;
 
@@ -42,7 +42,7 @@ function loadLogo(brand) {
 
 async function loadAllLogos() {
   const [logos] = await Promise.all([
-    Promise.all(trustedBy.map(loadLogo)),
+    Promise.all(partOf.map(loadLogo)),
     document.fonts ? document.fonts.ready : Promise.resolve(),
   ]);
   cachedLogos = logos.filter(Boolean);
@@ -128,9 +128,31 @@ export default function TrustedBy() {
 
   if (logos && logos.length === 0) return null;
 
-  const renderLogo = (brand) => (
+  const renderLogo = (brand, isDuplicate = false) => (
     <div key={brand.id} className="trusted-logo-wrapper">
-      {brand.type === "custom" ? (
+      {brand.link ? (
+        <a
+          className="trusted-logo-link"
+          href={brand.link}
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label={`Visit ${brand.name} website`}
+          tabIndex={isDuplicate ? -1 : undefined}
+        >
+          {brand.type === "custom" ? (
+            <TechniSchoolsLogo className="trusted-logo-svg" />
+          ) : (
+            <img
+              src={brand.src}
+              alt=""
+              className="trusted-logo-img"
+              style={brand.ratio ? { aspectRatio: brand.ratio } : undefined}
+              decoding="async"
+              draggable={false}
+            />
+          )}
+        </a>
+      ) : brand.type === "custom" ? (
         <TechniSchoolsLogo className="trusted-logo-svg" />
       ) : (
         <img
@@ -147,7 +169,7 @@ export default function TrustedBy() {
 
   return (
     <section className="trusted-section" id="trusted">
-      <p className="trusted-text">Trusted by</p>
+      <p className="trusted-text">Part of</p>
 
       <div
         className="trusted-marquee-container"
@@ -170,7 +192,7 @@ export default function TrustedBy() {
                 className="marquee-group"
                 aria-hidden={i > 0 ? true : undefined}
               >
-                {logos ? logos.map(renderLogo) : null}
+                {logos ? logos.map((brand) => renderLogo(brand, i > 0)) : null}
               </div>
             ))}
           </div>
