@@ -1,9 +1,32 @@
 import { projects, translations } from "../Data/data.js";
 import "./Projects.css";
-import { FaGithub } from "react-icons/fa";
+import {
+  FaGithub,
+  FaCheckCircle,
+  FaClock,
+  FaLock,
+  FaExternalLinkAlt,
+} from "react-icons/fa";
 
 export default function Projects({ lang }) {
   const t = translations[lang].projects;
+
+  const getStatusIcon = (status) => {
+    switch (status?.toLowerCase()) {
+      case "finished":
+        return (
+          <FaCheckCircle className="status-icon finished" title="Finished" />
+        );
+      case "working":
+      case "ongoing":
+        return <FaClock className="status-icon ongoing" title="In Progress" />;
+      case "not-started":
+      case "future":
+        return <FaLock className="status-icon future" title="Not Started" />;
+      default:
+        return null;
+    }
+  };
 
   return (
     <section className="projects-section" id="projects">
@@ -14,16 +37,27 @@ export default function Projects({ lang }) {
 
       <div className="projects-grid">
         {projects.map((project) => (
-          <a
-            href={project.link}
-            target="_blank"
-            rel="noreferrer"
-            className="project-card"
-            key={project.id}
-          >
+          <div className="project-card" key={project.id}>
             <div className="project-card-header">
               <h3 className="project-card-title">{project.title[lang]}</h3>
-              <FaGithub className="project-icon" />
+
+              <div className="project-icons-container">
+                {getStatusIcon(project.status)}
+                {project.egLink && (
+                  <FaExternalLinkAlt
+                    className="project-icon"
+                    style={{ cursor: "pointer" }}
+                    title="Live Demo"
+                    onClick={() => window.open(project.egLink, "_blank")}
+                  />
+                )}
+                <FaGithub
+                  className="project-icon"
+                  style={{ cursor: "pointer" }}
+                  title="GitHub Repository"
+                  onClick={() => window.open(project.ghLink, "_blank")}
+                />
+              </div>
             </div>
 
             <p className="project-description">{project.description[lang]}</p>
@@ -35,7 +69,7 @@ export default function Projects({ lang }) {
                 </span>
               ))}
             </div>
-          </a>
+          </div>
         ))}
       </div>
     </section>
