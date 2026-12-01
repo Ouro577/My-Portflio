@@ -18,7 +18,7 @@ export const socials = [
     { name: "GitHub", url: "https://github.com/SandwichEater577", color: "#ffffff" },
     { name: "Discord", url: "https://discord.com/users/1328862858582425673", color: "#5865F2" },
     { name: "Slack", url: "https://hackclub.slack.com/team/U0CBTU8KKPF", color: "#4A154B" },
-    { name: "School Email", url: "mailto:u178_kosmic_waw@technischools.com", mail: "u178_kosmic_waw@technischools.com", color: "#EA4335" },
+    { name: "Email", url: "mailto:ouro@technischools.com.pl", mail: "ouro@technischools.com.pl", color: "#EA4335" },
     { name: "Instagram", url: "https://www.instagram.com/ouro.dev/", color: "#E1306C" }
 ];
 
@@ -31,19 +31,19 @@ export const skills = [
     { name: "CSS", color: "#1572B6", link: "https://developer.mozilla.org/en-US/docs/Web/CSS" },
     { name: "PHP", color: "#777BB4", link: "https://www.php.net/" },
     { name: "SQL", color: "#00758F", link: "https://www.w3schools.com/sql/" },
-    { name: "Bash", color: "#4EAA25", link: "https://www.gnu.org/software/bash/" },
+    { name: "Zsh", color: "#4EAA25", link: "https://www.gnu.org/software/bash/" },
     { name: "C", color: "#A8B9CC", link: "https://en.wikipedia.org/wiki/C_(programming_language)" },
     { name: "Node.js", color: "#339933", link: "https://nodejs.org/" },
     { name: "Git", color: "#F05032", link: "https://git-scm.com/" }
 ];
 
 export const setup = [
-    { name: { en: "Operating System", pl: "System" }, value: "EndeavourOS ", icon: EOS },
-    { name: { en: "Primary Editor", pl: "Główny Edytor" }, value: "VS Code", icon: "vscode" },
-    { name: { en: "Terminal Editor", pl: "Edytor Terminalowy" }, value: "Helix", icon: "helix" },
-    { name: { en: "Daily Driver", pl: "Główny System" }, value: "Linux Main", icon: "linux" },
-    { name: { en: "Community", pl: "Społeczność" }, value: "Hack Club", icon: "hackclub" },
-    { name: { en: "Education", pl: "Edukacja" }, value: "TechniSchools", icon: "technischools" }
+    { name: { en: "Operating System", pl: "System" }, value: "EndeavourOS ", icon: EOS, id: 1 },
+    { name: { en: "Primary Editor", pl: "Główny Edytor" }, value: "VS Code", icon: "vscode", id: 2 },
+    { name: { en: "Terminal Editor", pl: "Edytor Terminalowy" }, value: "Helix", icon: "helix", id: 3 },
+    { name: { en: "Daily Driver", pl: "Główny System" }, value: "Linux Main", icon: "linux", id: 4 },
+    { name: { en: "Community", pl: "Społeczność" }, value: "Hack Club", icon: "hackclub", id: 5 },
+    { name: { en: "Education", pl: "Edukacja" }, value: "TechniSchools", icon: "technischools", id: 6 }
 ];
 
 export const projects = [
@@ -55,8 +55,23 @@ export const projects = [
             pl: "Implementacja Gry w Życie Conwaya w Pythonie z interfejsem terminalowym. Zawiera niestandardowe renderowanie i logikę symulacji."
         },
         tags: ["Python", "Terminal", "Algorithms"],
-        link: "https://github.com/SandwichEater577/Game-Of-Life"
+        ghLink: "https://github.com/SandwichEater577/Game-Of-Life",
+        egLink: null,
+        status: "finished"
     },
+    {
+        id: 2,
+        title: { en: "Mac OS 9", pl: "Mac OS 9" },
+        description: {
+            en: "A recreation of Mac OS 9 using React ( TSX ) and TailwindCSS. made the home screen, some apps and currently working on even more!",
+            pl: "Rekreacja Mac OS 9 przy użyciu React ( TSX ) i TailwindCSS. Stworzyłem ekran główny, kilka aplikacji i obecnie pracuję nad kolejnymi!"
+        },
+        tags: ["React", "TailwindCSS", "Frontend"],
+        ghLink: "https://github.com/SandwichEater577/Mac-OS-9",
+        egLink: "https://mac-os-9.vercel.app/",
+        status: "working"
+    },
+
 ];
 
 export const translations = {
@@ -108,23 +123,19 @@ export const translations = {
     }
 };
 
-export const trustedBy = [
+export const partOf = [
     {
         id: 1,
         name: "TechniSchools",
         type: "custom",
-        logo: "technischools"
+        logo: "technischools",
+        link: "https://technischools.com"
     },
     {
         id: 2,
         name: "Hack Club",
         type: "svg",
-        src: "https://hackclub.com/assets/hackClubLogoRed.svg"
-    },
-    {
-        id: 3,
-        name: "Techni Ventures",
-        type: "svg",
-        src: "/TechniVentures.svg"
+        src: "https://hackclub.com/assets/hackClubLogoRed.svg",
+        link: "https://hackclub.com"
     }
 ];
