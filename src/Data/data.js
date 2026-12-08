@@ -15,7 +15,7 @@ export const navLinks = [
 ];
 
 export const socials = [
-    { name: "GitHub", url: "https://github.com/SandwichEater577", color: "#ffffff" },
+    { name: "GitHub", url: "https://github.com/Ouro577", color: "#ffffff" },
     { name: "Discord", url: "https://discord.com/users/1328862858582425673", color: "#5865F2" },
     { name: "Slack", url: "https://hackclub.slack.com/team/U0CBTU8KKPF", color: "#4A154B" },
     { name: "Email", url: "mailto:ouro@technischools.com.pl", mail: "ouro@technischools.com.pl", color: "#EA4335" },
@@ -55,7 +55,7 @@ export const projects = [
             pl: "Implementacja Gry w Życie Conwaya w Pythonie z interfejsem terminalowym. Zawiera niestandardowe renderowanie i logikę symulacji."
         },
         tags: ["Python", "Terminal", "Algorithms"],
-        ghLink: "https://github.com/SandwichEater577/Game-Of-Life",
+        ghLink: "https://github.com/Ouro577/Game-Of-Life",
         egLink: null,
         status: "finished"
     },
@@ -67,7 +67,7 @@ export const projects = [
             pl: "Rekreacja Mac OS 9 przy użyciu React ( TSX ) i TailwindCSS. Stworzyłem ekran główny, kilka aplikacji i obecnie pracuję nad kolejnymi!"
         },
         tags: ["React", "TailwindCSS", "Frontend"],
-        ghLink: "https://github.com/SandwichEater577/macOS-9",
+        ghLink: "https://github.com/Ouro577/macOS-9",
         egLink: "https://mac-os-9.vercel.app/",
         status: "working"
     },
