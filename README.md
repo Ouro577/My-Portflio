@@ -34,6 +34,10 @@ I built a simple language toggle for English and Polish. Instead of hardcoding t
 
 ![Contact section](./Images/Contact.png)
 
+### Projects
+
+![Projects section](./Images/Projects.png)
+
 ### System Specs
 
 ![System Specs section](./Images/SystemSpecs.png)
