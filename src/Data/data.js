@@ -71,7 +71,18 @@ export const projects = [
         egLink: "https://mac-os-9.vercel.app/",
         status: "working"
     },
-
+    {
+        id: 3,
+        title: { en: "Game of Life 3D", pl: "Gra Życia 3D" },
+        description: {
+            en: "A 3D implementation of Conway's Game of life in 3D using Rust, OpenTUI ( Rust version ) and IOCraft. Fully rendered in terminal, 3D illusions using ASCII characters.",
+            pl: "Implementacja Gry w Życie Conwaya, w 3D przy użyciu Rust'a, OpenTUI ( wersja Rust ) i IOCraft. W pełni renderowane w terminalu, iluzje 3D przy użyciu znaków ASCII.",
+        },
+        tags: ["Rust", "Terminal", "Algorithms"],
+        ghLink: "https://github.com/Ouro577/3D-Game-Of-Life",
+        egLink: null,
+        status: "working"
+    }
 ];
 
 export const translations = {
